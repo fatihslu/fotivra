@@ -1,0 +1,48 @@
+GİZLİLİK POLİTİKASI (PRIVACY POLICY)
+
+Son Güncelleme Tarihi: 27 Kasım 2026
+Uygulama Adı: Recovery Studio
+Paket Adı: com.fuslu.fotivra
+Geliştirici / İletişim: fuslu – fuslu.dev@gmail.com
+
+Recovery Studio ("Uygulama"), kullanıcılarının gizliliğine ve kişisel verilerinin güvenliğine önem verir. Bu Gizlilik Politikası, Uygulamayı kullandığınızda hangi verilerin işlendiğini, izinlerin hangi amaçlarla kullanıldığını ve haklarınızı açıklar.
+
+1. Toplanan Veriler ve Cihaz İçi İşleme İlkesi
+
+Recovery Studio, Android cihazlarda kalıcı olarak silinmiş fotoğraf ve video kalıntılarını rootsuz olarak taramak ve kurtarmak amacıyla tasarlanmıştır.
+
+Dosyalarınız Sunucuya Yüklenmez: Uygulama tarafından taranan, önizlenen veya kurtarılan hiçbir fotoğraf, video ya da dosya geliştirici sunucularına veya herhangi bir üçüncü taraf bulut sistemine yüklenmez, aktarılmaz ve saklanmaz.
+Tamamen Cihaz İçi İşlem: Tüm tarama, dosya bütünlüğü doğrulama ve galeriye geri yükleme (Pictures/RecoveryStudio) işlemleri yalnızca kendi cihazınız üzerinde gerçekleştirilir.
+Kişisel Kimlik Bilgisi Toplanmaz: Uygulama üyelik/giriş gerektirmez; adınız, telefon numaranız, rehberiniz, konumunuz, kamera veya mikrofon verileriniz tarafımızca toplanmaz.
+2. Uygulama İzinleri ve Kullanım Amaçları
+
+Uygulama, yalnızca temel dosya kurtarma ve reklam işlevini yerine getirebilmek için aşağıdaki Android izinlerini kullanır:
+
+Depolama ve Medya Erişimi (READ_MEDIA_IMAGES, READ_MEDIA_VIDEO, READ_MEDIA_VISUAL_USER_SELECTED, READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE): Cihazınızdaki fotoğraf ve video kayıtlarını analiz etmek ve seçtiğiniz kurtarılabilir dosyaları cihaz galerisine kaydetmek için kullanılır.
+Tüm Dosyalara Erişim (MANAGE_EXTERNAL_STORAGE): Android'in standart galeri erişiminin ulaşamadığı sistem çöp kutuları, önbellek dizinleri ve küçük resim (.thumbnails / thumbdata) kalıntılarını tarayabilmek amacıyla yalnızca sizin açık onayınızla kullanılır. Bu izin başka hiçbir amaçla kullanılmaz.
+İnternet ve Ağ Durumu (INTERNET, ACCESS_NETWORK_STATE): Yalnızca uygulama içi ödüllü reklamların yüklenmesi ve gösterilmesi için internet bağlantısını kontrol etmek amacıyla kullanılır.
+Titreşim (VIBRATE): İşlem geri bildirimleri için kullanılır.
+3. Üçüncü Taraf Hizmetler (Google AdMob)
+
+Recovery Studio, ücretsiz tarama ve kurtarma deneyimini desteklemek amacıyla Google AdMob (Google Mobile Ads SDK) ödüllü reklam hizmetini kullanır.
+
+Uygulama geliştiricisi olarak biz kullanıcı verilerini toplamıyor olsak da, Google AdMob reklamların gösterilmesi, reklam performansının ölçülmesi ve sahteciliğin önlenmesi amacıyla Reklam Kimliği (Advertising ID), IP adresi, cihaz bilgileri ve reklam etkileşim verileri gibi teknik tanımlayıcıları işleyebilir.
+Google'ın verileri nasıl işlediği hakkında detaylı bilgi için Google Gizlilik Politikası'nı inceleyebilirsiniz:
+https://policies.google.com/privacy
+Cihazınızın ayarlarından (Ayarlar ➔ Google ➔ Reklamlar) Reklam Kimliğinizi sıfırlayabilir veya kişiselleştirilmiş reklamları devre dışı bırakabilirsiniz.
+4. Veri Güvenliği
+
+Dosyalarınız cihazınızdan dışarı çıkmadığı için, veri güvenliği cihazınızın kendi işletim sistemi koruması altındadır. Kurtarma işlemi yalnızca kullanıcının seçtiği dosyalar için ve kullanıcının açık onayıyla gerçekleştirilir; mevcut aktif galeri dosyalarınız değiştirilmez veya silinmez.
+
+5. Çocukların Gizliliği
+
+Recovery Studio 13 yaşın altındaki çocuklara yönelik değildir. Geliştirici tarafından 13 yaşın altındaki çocuklardan bilerek herhangi bir kişisel veri toplanmaz.
+
+6. Gizlilik Politikası Değişiklikleri
+
+Bu Gizlilik Politikası zaman zaman güncellenebilir. Değişiklikler bu sayfada yayınlandığı tarihten itibaren yürürlüğe girer.
+
+7. İletişim
+
+Bu Gizlilik Politikası veya uygulama izinleri hakkında sorularınız için bizimle iletişime geçebilirsiniz:
+E-posta: fuslu.dev@gmail.com
